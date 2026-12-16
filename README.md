@@ -73,4 +73,4 @@ I've kept the code as close to the listings as I could, with a few small differe
 
 ## About
 
-Written by Omphile Matheolane. I write about modular architecture at [modularmonolith.io](https://modularmonolith.io/) and maintain [Modulith Rules](https://modularmonolith.io/), an open-source ArchUnit library for enforcing module boundaries. The code here doesn't depend on it.
+Written by Omphile Matheolane. I maintain [Modulith Rules](https://modularmonolith.io/), an open-source library of ArchUnit rules for enforcing module boundaries in modular monoliths. The code here doesn't depend on it.
