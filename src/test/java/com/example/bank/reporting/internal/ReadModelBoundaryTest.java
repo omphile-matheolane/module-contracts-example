@@ -58,6 +58,7 @@ class ReadModelBoundaryTest {
                 FROM   payments.payment p
                 WHERE  p.status = 'SETTLED'
                 """))
+                .rootCause()
                 .hasMessageContaining("cannot drop columns from view");
     }
 }
