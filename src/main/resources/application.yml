@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: module-contracts-example
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/bank}
+    username: ${DB_USER:bank}
+    password: ${DB_PASSWORD:bank}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: none # Flyway owns the schema
+  flyway:
+    locations: classpath:db/migration
